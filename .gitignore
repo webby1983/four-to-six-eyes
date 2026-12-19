@@ -1,0 +1,15 @@
+# API-Schlüssel – niemals hochladen
+four-to-six-eyes/einstellungen.json
+einstellungen.json
+.env
+.env.*
+
+# Gebaute Skill-Pakete enthalten die Schlüssel
+dist/
+*.skill
+
+# Arbeitsdateien
+anfrage*.json
+__pycache__/
+*.pyc
+.DS_Store

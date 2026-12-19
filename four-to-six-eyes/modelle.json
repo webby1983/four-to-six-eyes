@@ -1,0 +1,36 @@
+{
+  "_info": "Modelle, Preise und Standardwerte. Enthält keine Schlüssel und darf auf GitHub. Stand: Dezember 2026. Preise vor Gebrauch mit den Listenpreisen der Anbieter abgleichen.",
+  "gpt": {
+    "modell": ["gpt-6.1-sol", "gpt-5.5"],
+    "modell_komplex": "gpt-6-astra",
+    "max_output_tokens": 8000,
+    "timeout_sekunden": 180,
+    "preise_usd_pro_1m_tokens": {
+      "_hinweis": "Eingabe / Ausgabe / gecachte Eingabe, OpenAI-Listenpreise Dezember 2026",
+      "gpt-6-astra": [10, 50, 1],
+      "gpt-6.1-sol": [2, 10, 0.1],
+      "gpt-6.1-terra": [1, 5, 0.05],
+      "gpt-6-sol": [2, 10, 0.2],
+      "gpt-5.5-pro": [30, 180, 30],
+      "gpt-5.5": [5, 30, 0.5],
+      "gpt-5.4-pro": [30, 180, 30],
+      "gpt-5.4": [2.5, 15, 0.25]
+    }
+  },
+  "gemini": {
+    "modell": ["gemini-3.8-flash", "gemini-3.6-flash"],
+    "modell_komplex": "gemini-4-argon",
+    "nur_paid_tier": ["gemini-4-argon", "gemini-3.1-pro-preview"],
+    "denktiefe": "high",
+    "max_output_tokens": 16000,
+    "timeout_sekunden": 180,
+    "preise_usd_pro_1m_tokens": {
+      "_hinweis": "Paid-Tier-Listenpreise Dezember 2026 [Eingabe, Ausgabe inkl. Denk-Tokens]. Flash-Modelle ab 1.1.2027: 1.50 / 7.50.",
+      "gemini-3.8-flash": [0.75, 3.75],
+      "gemini-3.6-flash": [0.75, 3.75],
+      "gemini-3.5-flash-lite": [0.3, 2.5],
+      "gemini-4-argon": [4, 20],
+      "gemini-3.1-pro-preview": [2, 12]
+    }
+  }
+}

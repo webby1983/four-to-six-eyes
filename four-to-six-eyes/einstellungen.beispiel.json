@@ -1,0 +1,11 @@
+{
+  "_info": "Vorlage. Am einfachsten mit einrichten.py ausfüllen lassen. Die echte Datei heißt einstellungen.json, steht in .gitignore und darf nie auf GitHub.",
+  "standard_anbieter": "gpt",
+  "gpt": {
+    "api_key": "HIER-OPENAI-API-KEY-EINFUEGEN"
+  },
+  "gemini": {
+    "api_key": "HIER-GEMINI-API-KEY-EINFUEGEN",
+    "tarif": "free"
+  }
+}
